@@ -58,11 +58,32 @@ Claude loads only what the task needs. UI content pulls in the style guide and b
 
 The default `brand-context.md` describes a visual-asset product. Replace it with your audience, voice samples, anti-examples, and hard constraints before you use it for another brand. A brand context you supply in a request overrides the default.
 
-## Pair it with design skills
+## Pair it with Impeccable and UI/UX Pro Max
 
-Let design skills own layout, color, type, and motion. Let content-engine own every string. Add this to your project's `CLAUDE.md`:
+Each skill owns a lane:
+
+| Skill | Owns |
+|---|---|
+| `ui-ux-pro-max` | Style, color palette, type, and design tokens |
+| `impeccable` | Layout, motion, critique, accessibility audit, and polish |
+| `content-engine` | Every string: headings, buttons, labels, empty states, errors, and onboarding text |
+
+UI/UX Pro Max has no microcopy rules. Impeccable does touch strings: `clarify` rewrites unclear text, `onboard` and `harden` write empty states and error messages, and `delight` can add a playful tone. Let those commands find weak spots, then rewrite each string with content-engine.
+
+Work in this order:
+
+1. Generate the design system with `ui-ux-pro-max` (`--design-system --persist`).
+2. Shape and build with `impeccable`.
+3. Run content-engine over every string.
+4. Finish with `impeccable` critique, audit, and polish. Keep the strings from step 3.
+
+Add this to your project's `CLAUDE.md`:
 
 ```
-All user-facing strings follow content-engine, applied after layout is set.
-Treat design-skill placeholder content as a draft. Rewrite it with content-engine.
+Design and content skills:
+- ui-ux-pro-max sets style, palette, and type. impeccable owns layout, motion, critique, audit, and polish.
+- content-engine owns every user-facing string. Run it after layout is set and before impeccable polish.
+- When an impeccable command (clarify, onboard, harden, delight, distill) changes a string, rewrite that string with content-engine. If their UX-writing guidance conflicts with content-engine, content-engine wins.
+- Treat design-skill placeholder content as a draft. Rewrite it with content-engine.
+- Brand voice for this project: [one-line audience and voice].
 ```
