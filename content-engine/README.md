@@ -1,8 +1,8 @@
-# copy-engine
+# content-engine
 
 Interface copy no one mistakes for AI.
 
-AI drafts give themselves away in the first line. copy-engine is a Claude skill that removes the tells, so your buttons, errors, and empty states read like a designer wrote them. It also turns messy notes into updates a busy stakeholder can act on, and lets you rehearse the hard conversation first.
+AI drafts give themselves away in the first line. content-engine is a Claude skill that removes the tells, so your buttons, errors, and empty states read like a designer wrote them. It also turns messy notes into updates a busy stakeholder can act on, and lets you rehearse the hard conversation first.
 
 ## See the difference
 
@@ -21,7 +21,7 @@ AI drafts give themselves away in the first line. copy-engine is a Claude skill 
 
 ## How it keeps copy human
 
-AI copy has tells: stock marketing words, descriptions that repeat their headings, and the same sentence shape on every card. copy-engine bans each one, then checks its own draft before you see it.
+AI copy has tells: stock marketing words, descriptions that repeat their headings, and the same sentence shape on every card. content-engine bans each one, then checks its own draft before you see it.
 
 The writing follows Smart Brevity, Plainspoken Language, and AP Style, with the Oxford comma.
 
@@ -36,7 +36,7 @@ The writing follows Smart Brevity, Plainspoken Language, and AP Style, with the 
 ## What's inside
 
 ```
-copy-engine/
+content-engine/
   SKILL.md                         Rules, routing, and self-check
   references/
     style-guide.md                 Words to avoid, plus the style rules
@@ -50,9 +50,9 @@ Claude loads only what the task needs. UI copy pulls in the style guide and bran
 
 ## Install
 
-**Claude:** zip the `copy-engine` folder, then add it as a skill in your skills settings.
+**Claude:** zip the `content-engine` folder, then add it as a skill in your skills settings.
 
-**Claude Code:** copy the folder to `~/.claude/skills/copy-engine/` for every project, or to `.claude/skills/copy-engine/` for one.
+**Claude Code:** copy the folder to `~/.claude/skills/content-engine/` for every project, or to `.claude/skills/content-engine/` for one.
 
 ## Make it yours
 
@@ -60,9 +60,9 @@ The default `brand-context.md` describes a visual-asset product. Replace it with
 
 ## Pair it with design skills
 
-Let design skills own layout, color, type, and motion. Let copy-engine own every string. Add this to your project's `CLAUDE.md`:
+Let design skills own layout, color, type, and motion. Let content-engine own every string. Add this to your project's `CLAUDE.md`:
 
 ```
-All user-facing strings follow copy-engine, applied after layout is set.
-Treat design-skill placeholder copy as a draft. Rewrite it with copy-engine.
+All user-facing strings follow content-engine, applied after layout is set.
+Treat design-skill placeholder copy as a draft. Rewrite it with content-engine.
 ```

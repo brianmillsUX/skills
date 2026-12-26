@@ -1,5 +1,5 @@
 ---
-name: copy-engine
+name: content-engine
 description: Writes interface copy (headings, buttons, empty states, errors, labels, descriptions) without AI tells. Also handles stakeholder communication, including updates and asks, roleplay with a skeptical stakeholder, and stakeholder context files. Use for UI copy, or when writing, rehearsing, or prepping for stakeholder conversations.
 ---
 
