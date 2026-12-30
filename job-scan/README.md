@@ -45,4 +45,4 @@ It's also easy to skip some criteria and then adjust or complete it later.
 
 ## Design is problem solving
 
-Brian Mills leads operations transformation for AI and data products in regulated industries, leading dev teams to turn research into standards and build systems that ship products with meaningful outcomes and measurable returns. A past UXPA International board director, he holds a master's degree in Human Factors in Information Design, is a Certified ScrumMaster, and has coached hundreds of product professionals.
+Brian Mills leads operations transformation for AI and data products in regulated industries, leading dev teams to turn research into standards and build systems that ship products with meaningful outcomes for measurable returns. A past UXPA International board director, he holds a master's in Human Factors in Information Design, is a Certified ScrumMaster, and has coached hundreds of product professionals.
