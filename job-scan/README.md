@@ -45,4 +45,4 @@ It's also easy to skip some criteria and then adjust or complete it later.
 
 ## Design is problem solving
 
-Brian Mills leads operations transformation for AI and data products. With proven wins at DTCC, Citi, American Express, Ford, and the U.S. government, he turns research into standards and builds systems for full-service developer teams to ship high-quality, outcome-driven products. A past UXPA International board director, he holds a master's degree in Human Factors in Information Design, is a Certified ScrumMaster, and has coached hundreds of product professionals.
+Brian Mills leads operations transformation via AI and data products. With proven wins at DTCC, Citi, American Express, Ford, and the U.S. government, he turns research into standards and builds systems for full-service developer teams to ship outcome-driven products. A past UXPA International board director, he holds a master's in Human Factors in Information Design, is a Certified ScrumMaster, and has coached hundreds of product professionals.
