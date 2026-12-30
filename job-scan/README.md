@@ -1,6 +1,6 @@
 # Job Scan: build your own job search digest
 
-Job Scan searches recent job postings in seconds to deliver opportunities worth your time, with an short brief on how each role fits.
+Job Scan searches recent job postings in seconds to deliver opportunities worth your time, with a short brief on how each role fits.
 
 **Why it matters:** Searching job boards every day takes hours. Instead, answer a few questions once, then receive results in minutes.
 
