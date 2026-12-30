@@ -2,7 +2,7 @@
 
 Job Scan searches recent job postings in seconds to deliver opportunities worth your time, with an short brief on how each role fits.
 
-**Why it matters:** Searching job boards every day takes hours. You answer some questions once, then read the results.
+**Why it matters:** Searching job boards every day takes hours. Instead, answer a few questions once, then receive results in minutes.
 
 ## What you'll get
 
@@ -45,4 +45,4 @@ It's also easy to skip some criteria and then adjust or complete it later.
 
 ## Design is problem solving
 
-Brian Mills drives operations transformation for AI and data products in regulated industries, leading teams to turn research into standards and build systems that ship products with meaningful outcomes for measurable returns. A past UXPA International board director, he holds a master's in Human Factors in Information Design, is a Certified ScrumMaster, and has coached hundreds of product professionals.
+Brian Mills drives operations transformation for AI and data products in regulated industries, leading teams to turn research into standards and build systems that ship products with meaningful outcomes for measurable returns. A past UXPA International board director, he holds a master's in Human Factors in Information Design, is a Certified ScrumMaster, and has coached hundreds of dev and product professionals.
